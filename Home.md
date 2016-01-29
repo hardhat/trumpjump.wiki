@@ -1,22 +1,22 @@
-Super Trump Jump
+# Super Trump Jump
 
 A fund raiser for 1st Brooklin Scouts.
 
-[++Menu++]
+## Menu
 
 New Game
 Credits
 - Tom FitzGerald, Joseph McCacbe, Jeffrey Wick, Seb Mitchel, Jordan Brown
  
 
-[++Assets++]
+## Assets
 
 - platform: brick wall
 - collectables: small potato, meat loaf, sign, money
 - character: walk cycle, jumping
 
 
-[++Game Play++]
+## Game Play
 
 - fast scrolling
 - tap screen or click space or click mouse to jump
@@ -26,7 +26,7 @@ Credits
 - damage:
 - death at the bottom of the virtual map
 
-[++ Modules ++]
+## Modules
 - dynamic map generator
 - jump physics
 - map drawing
