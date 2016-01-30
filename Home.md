@@ -21,8 +21,8 @@ Credits
 - fast scrolling
 - tap screen or click space or click mouse to jump
 - collect items
-- power ups:
-- power downs:
+- power ups: small potato, meat loaf, sign, money
+- power downs: little babies
 - damage:
 - death at the bottom of the virtual map
 
